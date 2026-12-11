@@ -135,7 +135,7 @@ search:"Search a lesson",watched:"Watched",mark:"Mark as watched",playing:"Video
 next:"Next",prev:"Back",finish:"Finish",begin:"Start",score:"Your score",of:"of",again:"Try again",time:"Time",q:"Question"}};
 /* Unit and lesson names */
 const LESSONS=[
-{id:1,v:"BROqKeA4cX0",u:{ar:"المادة",en:"Matter"},n:{ar:"حالات المادة",en:"States of matter"}},
+{id:1,v:"BROqKeA4cX0",u:{ar:"الوراثة",en:"Genetics"},n:{ar:"Mendel Laws",en:"Mendel Laws"}},
 {id:2,u:{ar:"المادة",en:"Matter"},n:{ar:"الذرة والجدول الدوري",en:"The atom and periodic table"}},
 {id:3,u:{ar:"الطاقة",en:"Energy"},n:{ar:"القوة والحركة",en:"Force and motion"}},
 {id:4,u:{ar:"الكائنات الحية",en:"Living things"},n:{ar:"الخلية",en:"The cell"}},
@@ -145,11 +145,12 @@ const HW=[
 {n:{ar:"رسم تركيب الذرة",en:"Draw the atom structure"},d:"2026-12-27"},
 {n:{ar:"ورقة عمل القوة والحركة",en:"Force and motion worksheet"},d:"2027-01-03"}];
 const QS=[
-{q:{ar:"أي حالة للمادة لها حجم ثابت وليس لها شكل ثابت؟",en:"Which state of matter has a fixed volume but no fixed shape?"},o:{ar:["الصلب","السائل","الغاز","البلازما"],en:["Solid","Liquid","Gas","Plasma"]},a:1},
-{q:{ar:"ما وحدة قياس القوة؟",en:"What is the unit of force?"},o:{ar:["نيوتن","جول","واط","باسكال"],en:["Newton","Joule","Watt","Pascal"]},a:0},
-{q:{ar:"أي جزء في الخلية ينتج الطاقة؟",en:"Which part of the cell releases energy?"},o:{ar:["النواة","الميتوكوندريا","الريبوسوم","الفجوة"],en:["Nucleus","Mitochondrion","Ribosome","Vacuole"]},a:1},
-{q:{ar:"ما الصيغة الكيميائية للماء؟",en:"What is the chemical formula of water?"},o:{ar:["CO₂","H₂O","O₂","NaCl"],en:["CO₂","H₂O","O₂","NaCl"]},a:1},
-{q:{ar:"أي كوكب هو الأقرب إلى الشمس؟",en:"Which planet is closest to the Sun?"},o:{ar:["الزهرة","الأرض","عطارد","المريخ"],en:["Venus","Earth","Mercury","Mars"]},a:2}];
+{q:{ar:"من هو أبو علم الوراثة؟",en:"Who is known as the father of genetics?"},o:{ar:["مندل","داروين","باستير","واطسون"],en:["Mendel","Darwin","Pasteur","Watson"]},a:0},
+{q:{ar:"ما النبات الذي استخدمه مندل في تجاربه؟",en:"Which plant did Mendel use in his experiments?"},o:{ar:["الورد","القمح","نبات البازلاء","الذرة"],en:["Rose","Wheat","Pea plant","Corn"]},a:2},
+{q:{ar:"عند تزاوج نبات بازلاء طويل نقي (TT) مع نبات قصير نقي (tt)، كيف تكون صفة أفراد الجيل الأول F1؟",en:"A pure tall pea plant (TT) is crossed with a pure short one (tt). What are the F1 plants like?"},o:{ar:["كلها طويلة","كلها قصيرة","نصفها طويل ونصفها قصير","ثلاثة طويلة لكل قصير واحد"],en:["All tall","All short","Half tall, half short","Three tall for every short"]},a:0},
+{q:{ar:"ما النسبة المظهرية في الجيل الثاني F2 عند تزاوج (Tt × Tt)؟",en:"What is the phenotypic ratio in F2 when Tt is crossed with Tt?"},o:{ar:["1 : 1","3 : 1","9 : 3 : 3 : 1","1 : 2 : 1"],en:["1 : 1","3 : 1","9 : 3 : 3 : 1","1 : 2 : 1"]},a:1},
+{q:{ar:"أي قانون ينص على أن الأليلين لكل صفة ينفصلان عند تكوين الجاميتات، فيحمل كل جاميت أليلاً واحداً؟",en:"Which law says the two alleles of a trait separate when gametes form, so each gamete carries one allele?"},o:{ar:["قانون السيادة","قانون انعزال العوامل","قانون التوزيع الحر","قانون الارتباط"],en:["Law of Dominance","Law of Segregation","Law of Independent Assortment","Law of Linkage"]},a:1},
+{q:{ar:"أي قانون ينص على أن الصفات المختلفة تُورَّث بشكل مستقل عن بعضها؟",en:"Which law says different traits are inherited independently of each other?"},o:{ar:["قانون السيادة","قانون انعزال العوامل","قانون التوزيع الحر","قانون الارتباط"],en:["Law of Dominance","Law of Segregation","Law of Independent Assortment","Law of Linkage"]},a:2}];
 
 let lang="ar",tab="",watched=new Set(),subm=new Set(),timerId=null,qz=null;
 const $=s=>document.querySelector(s);
